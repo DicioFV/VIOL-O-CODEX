@@ -1,0 +1,36 @@
+{
+  "name": "Curso Mestre de Violao e Guitarra",
+  "short_name": "Curso Mestre",
+  "description": "Plataforma premium para aprender violao, guitarra, cifras e ferramentas musicais.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08080d",
+  "theme_color": "#f97316",
+  "categories": ["education", "music", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Cifras",
+      "short_name": "Cifras",
+      "description": "Abrir biblioteca inicial de cifras.",
+      "url": "/cifras",
+      "icons": [{ "src": "/icons/icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Metronomo",
+      "short_name": "Metronomo",
+      "description": "Abrir metronomo profissional START.",
+      "url": "/ferramentas/metronomo",
+      "icons": [{ "src": "/icons/icon.svg", "sizes": "any" }]
+    }
+  ]
+}
